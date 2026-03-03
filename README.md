@@ -94,7 +94,7 @@ The structural parallel is exact. In both cases:
 - The system falls back to **weaker contextual proxies** (what page they're on, what they searched)
 - The result is **reduced targeting precision** that compounds across the funnel
 
-At Amazon, I built clickstream measurement from scratch to quantify misrouting impact, scoped an ML intent model using abandoned-cart signals and search ref tags to recover user intent, and defined incrementality guardrails to validate lift from improved routing.
+At Amazon, I analyzed clickstream data to quantify misrouting impact. This solution was to understand how a potential ML intent model using abandoned-cart signals and search ref tags to recover user intent can be built, and how incrementality can be measured.
 
 The intent recovery work in Notebook 3 is a direct extension of that problem — what's the minimum viable signal needed to recover useful intent, and what's the marginal value of each signal type? The answer has the same shape in both contexts.
 
